@@ -4,3 +4,6 @@ __pycache__/
 Состояние.json
 
 ~$*
+
+_imgs_tmp/
+_backup_*.docx
