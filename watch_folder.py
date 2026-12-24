@@ -96,7 +96,7 @@ def check_folder(folder):
         if disappeared:
             lines.append("Исчезли: " + ", ".join(disappeared))
         if not lines:
-            lines.append("Изменений нет.")
+            lines.append("Ничего не изменилось.")
         append_report(header, lines)
 
     state[folder_name] = current
